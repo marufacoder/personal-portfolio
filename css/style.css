@@ -1,0 +1,164 @@
+*{
+    box-sizing: border-box;
+}
+.nav-item{
+    margin-left: 15px;
+    border-radius: 10px;
+    transition: .8s ease;
+    padding: 0 5px;
+}
+.nav-item:hover{
+  background-color: blueviolet;
+}
+.nav-item:hover a{
+    color: beige !important;
+}
+.nav-item a{
+    font-size: 20px;
+    font-weight: 600;
+}
+.nav-item a.active{
+    color: blue !important;
+}
+.text-justify{
+    text-align: justify;
+}
+ .progress{
+    margin-bottom: 10px;
+    /* padding: 20px 0; */
+    height: 30px !important;
+} 
+/*  */
+.progress {
+  margin-bottom: 15px;
+  height: 25px;
+}
+
+/* Base animation */
+.progress-bar {
+  width: 0;
+  animation: fillBar 5s ease forwards;
+}
+
+/* Individual widths + delays */
+.skill1 {
+  animation-delay: 0.3s;
+  width: 95%;
+}
+.skill2 {
+  animation-delay: 0.6s;
+  width: 90%;
+}
+.skill3 {
+  animation-delay: 0.9s;
+  width: 70%;
+}
+.skill4 {
+  animation-delay: 1.2s;
+  width: 80%;
+}
+
+/* Final widths */
+.skill1 { --target-width: 95%; }
+.skill2 { --target-width: 90%; }
+.skill3 { --target-width: 70%; }
+.skill4 { --target-width: 80%; }
+
+/* Animation keyframe */
+@keyframes fillBar {
+  from {
+    width: 0;
+  }
+  to {
+    width: var(--target-width);
+  }
+}
+/*  */
+
+ /* .skill1{
+width: 95%;
+ }
+ 
+ .skill2{
+width: 90%;
+ }
+   .skill3{
+width: 70%;
+ }
+   .skill4{
+width: 80%;
+ }
+ .progress-bar{
+    font-size: 20px;
+ } */
+ .info-hover a{
+transition: .5s ease;
+ }
+  .info-hover:hover a{
+transform: scale(1.2) translateY(5px);
+ }
+ .division{
+    padding: 1px;
+
+
+ }
+ .icons{
+  background-color: rgb(209, 241, 232);
+  color: rgb(13, 13, 126);
+  transition: .5s ease;
+ }
+ .card-hover:hover .icons{
+background-color: rgb(22, 14, 87);
+color: white;
+ }
+ .card-hover:hover a i{
+  font-size: 20px;
+  margin-top: 10px;
+ }
+ .bi-arrow-right-short{
+  transition: .5s ease;
+ }
+ .card-hover:hover .bi-arrow-right-short{
+  transform: translateX(5px);
+ }
+  .card-hover:hover{
+    filter: drop-shadow(5px 2px 2px rgb(132, 179, 218));
+    /* box-shadow: 1px 1px 1px 1px rgb(66, 46, 46); */
+  }
+  /* .progress {
+  height: 35px;
+}
+.division {
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+@media (max-width: 576px) {
+  .division {
+    font-size: 12px;
+    padding: 1px;
+  }
+
+  .progress-bar {
+    font-size: 12px;
+  }
+}
+.client-text{
+  height: 60px;
+}
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+
+.font-f{
+  font-family:'Playfair';}
+/* .dhaka{
+  margin-left: 70px;
+} */
+ .playf p{
+font-family: 'Playfair';
+ }
